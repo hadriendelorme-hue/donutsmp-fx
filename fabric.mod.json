@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "donutfx",
+  "version": "${version}",
+  "name": "DonutFX",
+  "description": "Animated popups, particles and sounds when you get paid, sell on the auction or receive an order on DonutSMP. Crazy tier from 20M. Test: /donutfx test 25M",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/donutfx/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.donutfx.DonutFxClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
